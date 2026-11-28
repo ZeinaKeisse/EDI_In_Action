@@ -33,3 +33,15 @@
 @media(max-width:800px){.ra-shell{align-items:start}.ra-actions{width:100%}.ra-explanation{margin-top:9px}}
 @media(max-width:520px){.read-aloud-bar{padding-inline:5%}.ra-actions{gap:7px}.ra-actions button,.ra-actions select{min-height:44px;font-size:.83rem;padding:9px 10px}.ra-actions .ra-start{flex:1;min-width:160px}.ra-identity span{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.read-aloud-bar *{transition:none!important;animation:none!important}}
+
+/* Optional contact form: shared support route and footer. */
+.prose .support-contact{margin:0 0 2rem}
+.prose .support-contact h2{margin-top:0}
+.support-contact p{font-size:1rem}
+.support-contact .btn{font-size:1rem;max-width:100%;text-align:center}
+.support-contact .button-row{margin:1.25rem 0 .9rem}
+.support-contact p.support-note{font-size:.875rem;line-height:1.6}
+.support-contact p:last-child{margin-bottom:0}
+.footer-links .contact-footer-link{font-size:.875rem}
+.footer-link-note{display:block;font-size:.875rem;line-height:1.5;color:#66616c}
+@media(max-width:520px){.support-contact{padding:24px}.support-contact .btn{width:100%}}

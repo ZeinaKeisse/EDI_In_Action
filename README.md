@@ -1,5 +1,8 @@
 # EDI in Action — complete GitHub Pages package
 
+**Updated 28 November 2026:** the contact and website feedback form is now linked
+from Accessibility & Support, the footer, the Curriculum User Guide, and Privacy & Sharing.
+
 This is the complete static website, including the latest interactive
 Curriculum User Guide and the changes made in response to the group peer review.
 
@@ -45,7 +48,7 @@ download. Writing and revisiting kept questions remain optional.
 
 ## Upload the package
 
-1. Download and extract `EDI_in_Action_GitHub_Pages.zip` on your computer.
+1. Download and extract `EDI_in_Action_Contact_Form_GitHub_Pages.zip` on your computer.
 2. Open or create a GitHub repository, for example `edi-in-action`. GitHub Free
    supports Pages from public repositories; other plans may support private
    repositories. Choose visibility with that in mind.
@@ -198,7 +201,10 @@ presentation stops the player and its caption controller.
 - Padlet sharing is optional and separate. Nothing from a private plan is
   posted automatically. The board’s access and moderation arrangements remain
   as described on the website.
-- External videos, Padlet, and reference links require internet access and use
+- The optional Google Forms contact form sends only the information visitors
+  choose to submit. It does not automatically receive activity notes or plans.
+  Name and email are not required; an email address can be provided for a reply.
+- External videos, Padlet, Google Forms, and reference links require internet access and use
   the providers’ access and privacy arrangements.
 - The optional presentation loads a Vimeo player on slide 4. Autoplay with sound
   depends on browser settings. The slide’s English captions and video transcript
@@ -283,3 +289,25 @@ action.
 ## Optional Padlet discussion navigation
 
 The action-plan sidebar includes **Explore the optional Padlet discussion**, which scrolls directly to the site's **Connect with Other Educators** section. This does not open Padlet or post any personal notes. Visitors review the prompts and privacy guidance before optionally opening Padlet in a separate tab. A shareable `#padlet-discussion` route opens the same section directly.
+
+## Contact and website feedback
+
+The contact form is [EDI in Action – Contact & Website Feedback](https://forms.gle/St5jYPHjRSVKiJ4o7).
+
+- **Accessibility & Support:** a prominent **Contact the Team / Report an Issue**
+  button appears before the access options.
+- **Footer:** **Contact & Report an Issue** is available throughout the website.
+- **Curriculum User Guide:** the troubleshooting section explains how to use it.
+- **Privacy & Sharing:** explains what submitting the form shares and that private
+  activity responses are not sent automatically.
+- Both the contact form and Padlet open separately in new tabs. The form is for
+  questions, suggestions, accessibility barriers, technical issues, and content
+  concerns; Padlet remains the optional educator discussion space.
+
+This package contains all 46 website files and assets. It retains the read-aloud
+controls, the Padlet jump link, captions and transcript, and the existing
+search-engine noindex tags. Slide 4 still attempts autoplay with sound.
+
+Upload the extracted package contents to replace the matching files in your
+GitHub repository. The live GitHub Pages site changes only after you upload and
+commit these files and its deployment completes.
