@@ -233,7 +233,7 @@ working-preview labels, creator credits, and search-engine `noindex` request.
 `noindex` is not a password or access restriction. This export clarifies hosting and account access for a static GitHub copy and
 includes explicit search-engine indexing rules in the HTML head.
 
-EDI in Action is an ETEC 510 design project by **(Avery) Yan Gao, Shishona Austin,
+EDI in Action is an ETEC 510 design project by **Yan Gao, Shishona Austin,
 and Zeina Keisse**, at the University of British Columbia. Retain the creator
 credits and source acknowledgements, including those in Shishona Austin’s
 presentation. Linked and included third-party material retains its own terms.
