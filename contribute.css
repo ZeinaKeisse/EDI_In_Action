@@ -11,3 +11,6 @@
 #padlet-discussion,#connect-title{scroll-margin-top:24px;}
 #connect-title:focus{outline:3px solid #563e61;outline-offset:5px;border-radius:3px;}
 @media(max-width:620px){.contribute-shell .plan-aside .plan-padlet-jump{width:100%;justify-content:center;}}
+.padlet-attribution{margin:14px 0 18px;padding:10px 0;border-top:1px solid #d5c7de;color:#55475e;font-size:.875rem;line-height:1.7}
+.padlet-attribution>div{display:block;margin:0 0 3px}
+.padlet-attribution strong{font-weight:650}

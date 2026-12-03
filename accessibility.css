@@ -45,3 +45,15 @@
 .footer-links .contact-footer-link{font-size:.875rem}
 .footer-link-note{display:block;font-size:.875rem;line-height:1.5;color:#66616c}
 @media(max-width:520px){.support-contact{padding:24px}.support-contact .btn{width:100%}}
+
+/* About This Learning Artifact: concise disclosure at the end of Privacy & Sharing. */
+.artifact-about-privacy{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.1rem;margin-bottom:2rem}
+.artifact-about-privacy h2{scroll-margin-top:1rem}
+.artifact-about-privacy p{max-width:76ch}
+
+/* Copyright and attribution notice follows About This Learning Artifact. */
+.copyright-attribution{border-top:1px solid var(--line);margin-top:2.25rem;padding-top:1.15rem;margin-bottom:2rem}
+.copyright-attribution h2{scroll-margin-top:1.4rem}
+.copyright-attribution p{max-width:76ch}
+.footer-copyright{max-width:1130px;margin:0 auto;padding:0 0 20px;text-align:center;font-size:.83rem;color:#655c69;line-height:1.65}
+@media(max-width:520px){.footer-copyright{padding:4px 22px 18px;font-size:.77rem}}
