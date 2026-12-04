@@ -34,7 +34,7 @@
     const nodes = Array.from(main.querySelectorAll('h1,h2,h3,h4,h5,p,li,summary,figcaption,blockquote,label'));
     const lines = [];
     nodes.forEach(el => {
-      if (el.closest('[hidden],[aria-hidden="true"],script,style,nav')) return;
+      if (el.closest('[hidden],[aria-hidden="true"],[data-read-aloud-exclude],.case-note-text,script,style,nav')) return;
       if (!el.getClientRects().length) return;
       // A list item containing child paragraphs would otherwise read twice.
       if (el.matches('li') && el.querySelector('p,ul,ol,li')) return;
@@ -53,7 +53,9 @@
       if (lines[lines.length - 1] !== value) lines.push(value);
     });
     if (lines.length === 0) {
-      const fallback = (main.innerText || '').replace(/\s+/g, ' ').trim();
+      const safeCopy = main.cloneNode(true);
+      safeCopy.querySelectorAll('[data-read-aloud-exclude],.case-note-text,textarea,input,[contenteditable="true"]').forEach(el => el.remove());
+      const fallback = (safeCopy.textContent || '').replace(/\s+/g, ' ').trim();
       if (fallback) lines.push(fallback);
     }
     // Short utterances improve responsiveness across browser speech engines.
