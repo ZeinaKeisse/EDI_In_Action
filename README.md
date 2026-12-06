@@ -51,7 +51,7 @@ download. Writing and revisiting kept questions remain optional.
 
 ## Upload the package
 
-1. Download and extract `EDI_in_Action_Shishona_Case_2_COMPLETE_GitHub_Pages.zip` on your computer.
+1. Download and extract `EDI_in_Action_Phase_4_Final_GitHub_Pages.zip` on your computer.
 2. Open or create a GitHub repository, for example `EDI_In_Action`. GitHub Free
    supports Pages from public repositories; other plans may support private
    repositories. Choose visibility with that in mind.
