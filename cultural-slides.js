@@ -10,7 +10,7 @@ function hasCulturalSlideVideo(slide) {
 }
 
 function culturalSlideMediaMarkup(slide) {
-  return hasCulturalSlideVideo(slide) ? `<iframe title="FNESC: The Importance of Including Authentic First Peoples Resources in BC Classrooms" src="https://player.vimeo.com/video/522356808?dnt=1&amp;autoplay=1&amp;muted=0&amp;playsinline=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" tabindex="0"></iframe>` : '';
+  return hasCulturalSlideVideo(slide) ? `<iframe title="FNESC and FNSA: The Importance of Including Authentic First Peoples Resources in BC Classrooms" src="https://player.vimeo.com/video/522356808?dnt=1&amp;autoplay=1&amp;muted=0&amp;playsinline=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" tabindex="0"></iframe>` : '';
 }
 
 function culturalSlideVideoHelpMarkup(slide) {

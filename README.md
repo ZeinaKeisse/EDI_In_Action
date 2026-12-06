@@ -1,7 +1,10 @@
 # EDI in Action — complete GitHub Pages package
 
-**Updated 28 November 2026:** the contact and website feedback form is now linked
-from Accessibility & Support, the footer, the Curriculum User Guide, and Privacy & Sharing.
+This release includes Shishona Austin’s revised Case 2 for intermediate Social Studies.
+Open `#culture` to read the fictional 2014 resource description and `#culture-explore`
+to review the same evidence. The Curriculum User Guide includes a matching worked
+example. The Toolkit and supporting presentation identify the sources used for
+the definition of authentic texts, the slide 4 video, and BC Professional Standard 9.
 
 This is the complete static website, including the latest interactive
 Curriculum User Guide and the changes made in response to the group peer review.
@@ -48,8 +51,8 @@ download. Writing and revisiting kept questions remain optional.
 
 ## Upload the package
 
-1. Download and extract `EDI_in_Action_Contact_Form_GitHub_Pages.zip` on your computer.
-2. Open or create a GitHub repository, for example `edi-in-action`. GitHub Free
+1. Download and extract `EDI_in_Action_Shishona_Case_2_COMPLETE_GitHub_Pages.zip` on your computer.
+2. Open or create a GitHub repository, for example `EDI_In_Action`. GitHub Free
    supports Pages from public repositories; other plans may support private
    repositories. Choose visibility with that in mind.
 3. In the repository, use **Add file → Upload files**. For a newly created empty
@@ -168,7 +171,7 @@ changed files to the same publishing branch and check the deployed result.
 ## Slide 4 video, captions, and transcript
 
 Open the optional presentation at `#culture-slides` and choose **slide 4**.
-The FNESC Vimeo video attempts to play with sound, subject to browser settings.
+The FNESC/FNSA Vimeo video attempts to play with sound, subject to browser settings.
 English captions prepared by **Zeina Keisse** appear below the video and are on
 by default. Use **Captions on/off** to show or hide them. They follow the
 player’s media time, including pauses and seeks.
@@ -251,7 +254,7 @@ resources. This package does not add a new license for third-party resources.
 - [Configure the publishing branch and folder](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 - [Create and view a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 
-Published source commit: `b3ffaacd88c983e4fcfc753230a0f547f3effe3c`.
+Source repository commit used for this package: `46201c4cf6caa9c2e8a0fb911eb44a50cd65c06a`. The Case 2 updates are included in this ZIP.
 This package includes the slide 4 captions and transcript, with hosting/access
 wording adapted for a standalone GitHub Pages deployment.
 
@@ -270,7 +273,7 @@ voices may rely on browser services. No separate speech API is shipped with the
 website. The toolbar does not replace a screen reader. If speech synthesis is
 unavailable, visitors can use native Read aloud/VoiceOver/NVDA or read the
 website text. To avoid competing audio, pause or mute the slide 4 video
-before listening to the page; the FNESC video retains autoplay-with-sound
+before listening to the page; the FNESC/FNSA video retains autoplay-with-sound
 (subject to the browser's policies).
 
 The additional CSS strengthens keyboard focus, borders and placeholder contrast.
@@ -280,11 +283,7 @@ assistive-technology and media testing before claiming WCAG conformance.
 
 ## Release information
 
-This package integrates the previously proposed EDI in Action refinements,
-without altering the programme's teaching cases, team credits, video playback,
-noindex directives or existing activity downloads. It is a local release
-package for GitHub Pages; uploading to GitHub or other hosting is a separate
-action.
+The main page opens on Start here. This is a complete manual-upload release for the existing GitHub Pages site.
 
 ## Optional Padlet discussion navigation
 
@@ -304,7 +303,7 @@ The contact form is [EDI in Action – Contact & Website Feedback](https://forms
   questions, suggestions, accessibility barriers, technical issues, and content
   concerns; Padlet remains the optional educator discussion space.
 
-This package contains all 46 website files and assets. It retains the read-aloud
+This package contains all 48 website files, documentation, and assets. It retains the read-aloud
 controls, the Padlet jump link, captions and transcript, and the existing
 search-engine noindex tags. Slide 4 still attempts autoplay with sound.
 
